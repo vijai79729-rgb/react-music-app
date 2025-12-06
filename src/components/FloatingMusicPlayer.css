@@ -1,0 +1,26 @@
+/* FloatingMusicPlayer.css */
+.floating-music-player {
+  position: absolute;
+  width: 300px;
+  height: 200px;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  overflow: hidden;
+  z-index: 1000;
+  cursor: default;
+}
+
+.drag-handle {
+  height: 20px;
+  background-color: #007bff;
+  cursor: grab;
+}
+
+.drag-handle:active {
+  cursor: grabbing;
+}
+
+.player-content {
+  padding: 20px;
+}
